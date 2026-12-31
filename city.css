@@ -13,6 +13,7 @@
 .city-main .small{font-size:14px}
 .city-main .crumb{font-size:14px;margin-bottom:22px;color:var(--green)}
 .city-main .trust .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.city-main .trust strong{display:block;font-size:19px}
 .city-main .trust span{font-size:15px;color:var(--body)}
 .city-main .section{padding:64px 0;border-bottom:1px solid #e2e5db}
 .city-main .section.alt{background:white}
